@@ -3,6 +3,8 @@
 ## Important notice
 Timezone used in this library is **Japan Standard Time(UTC+0900)**. You may consider to wrapper function to convert your local timezone.
 
+This library assumes **eastern geographical longitude and north geographical latitude as plus**(eg. Tokyo: 139E42 = +139.70, 35N41 = +35.68).
+
 _____
 
 ## Usage
