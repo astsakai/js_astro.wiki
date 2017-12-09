@@ -3,7 +3,7 @@
 ## Important notice
 Timezone used in this library is **Japan Standard Time(UTC+0900)**. You may consider to wrapper function to convert your local timezone.
 
-This library assumes **eastern geographical longitude and north geographical latitude as plus**(eg. Tokyo: 139E42 = +139.70, 35N41 = +35.68).
+This library assumes **eastern geographical longitude and northern geographical latitude as plus**(eg. Tokyo: 139E42 = +139.70, 35N41 = +35.68).
 
 _____
 
@@ -14,7 +14,7 @@ If you use this library without Japan, you may use `calPlanetPosition2` instead 
 
 * Julian day
 * Planetary Position(Geocentric apparent ecliptic longitude): Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto
-* Lunar Node & apogee Longiture(from approximate osculate orbital elements)
+* Lunar Node & apogee Longitude(from approximate osculate orbital elements)
 * Longitude of Ascendant, MC(Mid heaven)
 	* All value is expressed in degree, without Julian day.
 
