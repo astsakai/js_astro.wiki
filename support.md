@@ -11,6 +11,7 @@
 | ページ | 行 | 誤 | 正 |
 |:------:|:--:|:---|:---|
 |iii     | 2  | 「はじめに」のページ数 | i |
+|79      | 12 | JavaScriptで記述することは不可能 | [node.jsであれば](https://www.npmjs.com/package/node-ephem)記述可能のようです。|
 
 _____
 
