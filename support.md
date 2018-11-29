@@ -15,7 +15,7 @@
 |46      | 5  | 未定義変数（Ω、L、L'） | 7.3.2（p.43）のものを使用してください |
 |46      | -2 | 視地方平均時 | 視地方恒星時 |
 |48      | 8  | ( arcsin sin ε arctan sin …… ) | ( arcsin sin ε sin arctan …… ) |
-|55, 56  | 表 A.1, 2 | 太陽の～ | 地球の～ |
+|55, 56  | 表 A.1, 2 | **太陽の～** | **地球の～** |
 |79      | 12 | JavaScriptで記述することは不可能 | [node.jsであれば](https://www.npmjs.com/package/node-ephem)記述可能のようです。|
 
 _____
